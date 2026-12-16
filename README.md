@@ -65,6 +65,8 @@ Eklemek istediğiniz bir kaynak mı var? Harika! Kurallar kısa:
 
 Bağlantılar her PR'da ve haftalık olarak otomatik kontrol edilir.
 
+Kod katkısı yapmak isterseniz [bistpanel](https://github.com/onuryuksel17/bistpanel)'deki [başlangıç görevlerine](https://github.com/onuryuksel17/bistpanel/labels/good%20first%20issue) bakın.
+
 *One resource per PR, alphabetical within a section, working and maintained links, mark paid resources with `(ücretli)`.*
 
 ## Lisans
