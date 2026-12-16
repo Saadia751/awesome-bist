@@ -50,6 +50,7 @@ Bir kaynak eksik mi? [Ekleyin](#katkı--contributing): tek satırlık bir PR yet
 
 ## Araştırma ve replikasyon
 
+- [bist-temettu-testi](https://github.com/onuryuksel17/bist-temettu-testi) - 2014 ve 2018 krizlerinde kurulan temettü portföylerinin point-in-time backtest'i: temettüler ana paranın ne kadarını reel olarak geri getirdi?
 - [qmj-bist](https://github.com/onuryuksel17/qmj-bist) - *Quality Minus Junk* (Asness, Frazzini & Pedersen, 2019) faktörünün Borsa İstanbul replikasyonu: kod ve toplu sonuçlar.
 
 ## Katkı / Contributing
